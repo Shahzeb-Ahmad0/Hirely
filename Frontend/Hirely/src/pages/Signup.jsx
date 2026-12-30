@@ -235,6 +235,9 @@ export default function Signup() {
               </div>
             </div>
 
+            <p className="block text-sm font-medium text-slate-700 mb-1.5">
+              <span className="text-red-500">Note -</span> Your username and password will be used as your login credentials.</p>
+
             <div className="flex items-start gap-2 pt-1">
               <input
                 id="terms"

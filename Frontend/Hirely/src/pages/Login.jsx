@@ -42,10 +42,6 @@ export default function Login() {
     const handleSubmit = (e) => {
         e.preventDefault();
         sendDataBackend(formData);
-        setFormData({
-            username: "",
-            password: "",
-        });
     };
 
 
@@ -156,7 +152,7 @@ export default function Login() {
                 name="username"
                 value={formData.username}
                 onChange={onChangeData}
-                placeholder="you@example.com"
+                placeholder="Enter your username"
                 required
                 className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"
               />
