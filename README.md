@@ -7,7 +7,7 @@ Hirely is an AI-powered interview preparation platform. Upload your resume, desc
 ## Features
 
 - **Resume Parsing** — Extracts and reads resume content from PDF uploads
-- **ATS Match Score** — Scores how well a resume aligns with a given job description
+- **Resume-Job Match Score** — Scores how well a resume aligns with a given job description
 - **AI-Generated Interview Questions** — Technical and behavioral questions tailored to the role, with guidance on how to answer them
 - **Skill Gap Analysis** — Identifies missing or weak skills, ranked by severity
 - **Preparation Roadmap** — Day-wise plan to help candidates prepare effectively
